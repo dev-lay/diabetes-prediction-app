@@ -117,4 +117,4 @@ Three models were trained and compared: **Logistic Regression**, **Decision Tree
 
 ## Streamlit Deployment Link
 
-🔗 [Live App]([[https://your-app-url.streamlit.app](https://www.kaggle.com/code/layana24/diabetes2](https://diabetes-predict-a.streamlit.app/)) 
+🔗 [Live App](https://diabetes-predict-a.streamlit.app/)
